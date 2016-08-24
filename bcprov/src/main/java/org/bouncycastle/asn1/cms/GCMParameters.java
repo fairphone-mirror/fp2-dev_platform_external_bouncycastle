@@ -18,7 +18,8 @@ import org.bouncycastle.util.Arrays;
    aes-nonce        OCTET STRING, -- recommended size is 12 octets
    // BEGIN android-changed
    // Was: aes-ICVlen       AES-GCM-ICVlen DEFAULT 12 }
-   aes-ICVlen       AES-GCM-ICVlen DEFAULT 16 }
+   //aes-ICVlen       AES-GCM-ICVlen DEFAULT 16 }
+    aes-ICVlen       AES-GCM-ICVlen DEFAULT 12 }
    // END android-changed
  * </pre>
  */
@@ -69,8 +70,9 @@ public class GCMParameters
         {
             // BEGIN android-changed
             // Was: this.icvLen = 12;
-            this.icvLen = 16;
+            //this.icvLen = 16;
             // END android-changed
+            this.icvLen = 12;
         }
     }
 
